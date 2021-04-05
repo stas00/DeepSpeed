@@ -135,6 +135,7 @@ def initialize(args=None,
                                 dist_init_required=dist_init_required,
                                 collate_fn=collate_fn,
                                 config_params=config_params)
+    #return (None, None, None, None)
 
     return_items = [
         engine,

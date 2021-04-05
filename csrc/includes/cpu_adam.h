@@ -71,6 +71,8 @@ public:
     }
     ~Adam_Optimizer()
     {
+      std::cout << "Adam Optimizer is destroyed." << std::endl;
+
         cudaFreeHost(_doubled_buffer[0]);
         cudaFreeHost(_doubled_buffer[1]);
     }
